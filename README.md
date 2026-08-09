@@ -1,3 +1,5 @@
+
+
 # WOTPlus
 _ _ _
 
@@ -48,7 +50,7 @@ WOTPlus遵循 **Material Design** 设计原则，使用最新的控件，诸如�
 
 DrawerLayout、CoordinatorLayout、Toolbar、FloatingActionButton、NavigationView、RecyclerView、CardView等
 
-**数据源**：由于坦克世界官网的战绩查询页面并没有暴露json接口，所以我使用的是获取战绩页面html并使用jsoup解析数据，实属无奈之举，也造成查询时耗时较长；
+**数据源**：早期版本因官网无JSON接口，采用jsoup解析HTML页面；现有代码已迁移至基于Retrofit + RxJava的JSON API请求，显著提升了查询效率与数据解析稳定性。
 
 开源库：
 
@@ -123,10 +125,3 @@ _ _ _
 
 差点忘了，土豪要是想打赏我的话，可以扫下面的支付宝(不说了，先去搬砖了)：
 ![ Zhangxx的支付宝 ](http://7xti0t.com2.z0.glb.clouddn.com/zhifubao)
-
-
-
-
-
-
-
